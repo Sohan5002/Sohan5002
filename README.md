@@ -1,83 +1,181 @@
-<h1 align="center">Hello 👋, I'm Sohan5002</h1>
-<h3 align="center">Backend Engineer | Architecting Scalable and Efficient Solutions for Tomorrow</h3>
+<h1 align="center">Hi 👋, I'm Sohan Sahu</h1>
+<h3 align="center">📊 Junior Analyst | Data Analyst | Aspiring Data Scientist & Data Engineer</h3>
 
-
-
----
-
-### 🌟 About Me
-- 💻 **Backend Software Engineer** dedicated to building robust and scalable backend systems for complex challenges.
-- 🌱 Currently focused on mastering **Spring Boot**, **Java frameworks**, **SQL**, and **backend architecture**.
-- 🚀 Passionate about **cloud technologies**, **microservices**, and creating **highly available systems**.
-- ✍️ Engaged in **competitive programming**, **open-source contributions**, and **collaborative development**.
-- 📫 Feel free to reach me at **sohansahu2025@gmail.com** for any inquiries or collaboration opportunities.
-
----
-
-### 🔧 Key Technologies & Tools  
-<p align="left">
-  <a href="https://spring.io/projects/spring-boot" target="_blank">
-    <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  </a>
-  <a href="https://www.java.com" target="_blank">
-    <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" alt="Java" />
-  </a>
-  <a href="https://www.sqlservercentral.com/" target="_blank">
-    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  </a>
-  <a href="https://www.docker.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker" />
-  </a>
-  <a href="https://kubernetes.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  </a>
-  <a href="https://kafka.apache.org/" target="_blank">
-    <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?logo=apache-kafka&logoColor=white" alt="Apache Kafka" />
-  </a>
-  <a href="https://www.microservices.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Microservices-01C1D6?logo=microservices&logoColor=white" alt="Microservices" />
-  </a>
-</p>
-
----
-
-### 🌐 Let's Connect  
-I enjoy discussing new ideas and collaborating on innovative projects. Feel free to reach out:
-
-- 🔗 [LinkedIn](https://linkedin.com/in/sohan-sahu-90a176229) - Connect with me professionally.
-- 🍳 [CodeChef](https://www.codechef.com/users/sohan_1610) - Explore my problem-solving skills on CodeChef.
-- 💻 [LeetCode](https://www.leetcode.com/sohan-741) - Dive into my coding journey on LeetCode.
-- 🏆 [HackerRank](https://www.hackerrank.com/sohan_sahu2025) - Discover my coding challenges and achievements on HackerRank.
-
----
-
-### 🚀 Let's Build Something Great Together  
-Ready to take the next step in our collaboration? You can contact me through:
-
-- 🔗 [LinkedIn](https://linkedin.com/in/sohan-sahu-90a176229) - Let's connect professionally.
-- 📧 [Email](mailto:sohansahu2025@gmail.com) - Reach out for collaboration or inquiries.
-- 🔄 [GitHub](https://github.com/Sohan5002) - Follow my repositories for updates and contributions.
-
-### 🔥 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan5002&layout=compact&theme=radical" alt="Top Languages" />
-  <br>
-  
+  <img src="https://img.shields.io/badge/SQL-Advanced-blue?style=for-the-badge&logo=mysql" />
+  <img src="https://img.shields.io/badge/Excel-Advanced-green?style=for-the-badge&logo=microsoft-excel" />
+  <img src="https://img.shields.io/badge/Python-Learning-yellow?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-Focused-orange?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sohan5002&show_icons=true&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sohan5002&hide_border=true" />
 </p>
 
 ---
 
-### 📂 Featured Repositories
-- [**Student Performance Analysis System**](https://github.com/Sohan5002/Student-Performance-Analysis-System)  
-  A comprehensive system designed to analyze and visualize student performance data, integrating backend APIs for robust functionality.
+## 🚀 About Me
+I am currently working as a **Junior Analyst**, focused on analyzing data, extracting insights, and supporting business decision-making.
 
-- [**Smart Contract Manager**](https://github.com/Sohan5002/Smart-Contract-Manager)  
-  A versatile tool built with Node.js for efficient management and deployment of smart contracts.
+- 📊 Strong in **SQL, Excel, and data analysis workflows**  
+- 📉 Experienced in **data cleaning, transformation, and EDA**  
+- 🧠 Learning **Python, Machine Learning, and Data Engineering concepts**  
+- ⚡ Interested in **building scalable data solutions and pipelines**  
+- 🎯 Goal: Solve real-world problems using **data-driven approaches**  
+
+📫 **Email:** sohansahu2025@gmail.com  
 
 ---
 
-### 🌟 Support My Work
-If you find my projects valuable:
-- 🌟 Star my repositories to show your support.
-- 🤝 Collaborate on open-source projects to contribute to the community.
-- 🗣️ Share my profile with others to help me connect with like-minded developers.
+## 🛠️ Skills & Tools  
+
+### 📊 Data Analysis  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=excel" />
+</p>
+
+- Advanced SQL (Joins, CTEs, Window Functions)  
+- Data Cleaning, Transformation & EDA  
+- Excel / Google Sheets (Pivot Tables, Advanced Formulas)  
+
+---
+
+### 📈 Data Visualization  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=powerbi" />
+</p>
+
+- Dashboard creation & reporting  
+- Business insights & storytelling  
+- Excel dashboards  
+
+---
+
+### 🧠 Data Science  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+- Pandas, NumPy (Data processing & analysis)  
+- Statistics & probability  
+- Machine Learning basics  
+
+---
+
+### ⚙️ Data Engineering  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,kafka" />
+</p>
+
+- ETL concepts & data pipelines  
+- Database design & optimization  
+- Real-time data basics (Kafka)  
+
+---
+
+### 💻 Programming  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java" />
+</p>
+
+- Python (Data Analysis & Automation)  
+- SQL (Advanced querying)  
+- Java (Supporting – backend & pipelines)  
+
+---
+
+### 🧰 Tools  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+- Git & GitHub (Version Control)  
+- Jupyter Notebook  
+- VS Code / IntelliJ  
+
+---
+
+## 📂 Featured Projects
+
+### 🔹 Student Performance Analysis System
+- 📊 Analyzed student datasets and generated insights  
+- ⚙️ Built SQL-based reporting system  
+- 📈 Designed performance metrics  
+
+---
+
+### 🔹 Smart Contract Manager
+- ⚙️ Backend project demonstrating data handling  
+- 🧩 Focus on system design and structured data  
+
+---
+
+### 🔹 🚧 JobRadar (In Progress)
+- 📍 Skill + location-based job insights  
+- 📊 Dashboard and filtering system  
+
+---
+## 📊 Portfolio Projects
+
+### 🔹 Student Performance Analysis System
+- 📊 Analyzed student datasets to identify performance trends  
+- ⚙️ Used SQL for data extraction and reporting  
+- 📈 Generated insights to support academic decision-making  
+
+<p align="center">
+  <img src="https://via.placeholder.com/400x200?text=Student+Dashboard" />
+</p>
+
+---
+
+### 🔹 Sales Data Analysis Dashboard (Recommended Project)
+- 📊 Cleaned and analyzed sales dataset using SQL & Excel  
+- 📈 Built interactive dashboard (KPIs: Revenue, Growth, Region-wise sales)  
+- 🎯 Provided actionable business insights  
+
+<p align="center">
+  <img src="https://via.placeholder.com/400x200?text=Sales+Dashboard" />
+</p>
+
+---
+
+### 🔹 🚧 JobRadar (In Progress)
+- 📍 Job insights based on skills and location  
+- 📊 Data filtering + dashboard visualization  
+- ⚡ Focus on real-time and scalable data  
+
+<p align="center">
+  <img src="https://via.placeholder.com/400x200?text=Job+Dashboard" />
+</p>
+---
+
+## 📈 Current Focus
+- Advanced SQL  
+- Python for Data Analysis  
+- Building real-world dashboards  
+- Preparing for product-based companies  
+
+---
+
+## 🌐 Connect With Me
+<p align="center">
+  <a href="https://linkedin.com/in/sohan-sahu-90a176229"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge"/></a>
+  <a href="https://github.com/Sohan5002"><img src="https://img.shields.io/badge/GitHub-black?logo=github&style=for-the-badge"/></a>
+  <a href="mailto:sohansahu2025@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge"/></a>
+</p>
+
+---
+
+## 🎯 Career Goal
+To become a **Data Analyst / Data Scientist / Data Engineer**  
+with strong expertise in **data analysis, machine learning, and scalable systems**
+
+---
+
+## ⭐ Support
+If you find my work useful:
+- ⭐ Star my repositories  
+- 🤝 Collaborate on data projects  
+- 📢 Share with others  
