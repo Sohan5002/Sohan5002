@@ -1,234 +1,274 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0052cc,100:00b4d8&height=200&section=header&text=Sohan%20Sahu&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20Analyst%20%7C%20Analytics%20Associate&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img width="100%" alt="Sohan Sahu - Java Backend Developer" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0B1220,50:102A43,100:087EBA&text=Sohan%20Sahu&fontSize=58&fontColor=FFFFFF&fontAlignY=45&desc=JAVA%20BACKEND%20DEVELOPER%20%7C%20SPRING%20BOOT%20%7C%20POSTGRESQL&descSize=15&descAlignY=65" />
 
-<br/>
+### Building secure, reliable and maintainable backend systems.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0052CC&center=true&vCenter=true&width=750&lines=📊+SQL+%7C+Power+BI+%7C+Python+%7C+Excel+%7C+DAX;🔍+Turning+Business+Data+into+Decisions;📈+99%25+Accuracy+%7C+500%2B+POIs%2FDay+%7C+150%2B+SQL+Problems;🚀+Currently+Working+as+Junior+Analyst+@+Deduce+Technologies)](https://git.io/typing-svg)
+*Correctness first. Security by design. Engineering with purpose.*
 
-<br/>
+<a href="https://linkedin.com/in/sohan-sahu-90a176229"><img src="https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
+<a href="mailto:sohansahu134589@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+<a href="https://github.com/Sohan5002"><img src="https://img.shields.io/badge/GitHub-Portfolio-0E7490?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sohan-sahu-90a176229)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sohan5002)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohansahu134589@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Sohan5002&style=for-the-badge&color=0052cc&label=Profile+Views)](https://github.com/Sohan5002)
+**Java Backend Developer · Backend Engineer · SDE-1**
+
+Bengaluru, India
 
 </div>
 
----
+## Sohan Sahu: Java Backend Developer
 
-## 👨‍💼 Professional Summary
+Java 21 · Spring Boot · Spring Security · Hibernate / JPA · PostgreSQL · JWT · REST APIs. Building **PayFlow**, a microservices-oriented payment system, as my primary engineering project.
 
-```text
-📍 Junior Analyst @ Deduce Technologies — Bengaluru, Karnataka
-🎯 Focused on: Data Analysis · BI Reporting · SQL · Power BI · Dashboard Development
-📊 Hands-on with datasets of 8,000+ records | 99%+ accuracy across QA & validation workflows
-🏆 150+ SQL problems solved | 2 end-to-end analytics projects published
-🎓 B.Tech in Information Technology — Technocrats Institute of Technology (CGPA: 7.5)
-```
-
-Data Analyst with proven, on-the-job experience in data validation, POI categorization, business reporting, and BI dashboard development. Currently working at **Deduce Technologies**, where I process **500+ records daily** with **99%+ accuracy** and have improved validation efficiency by **20%** through structured Excel workflows. Skilled in SQL, Power BI, Python, and Excel — with two published end-to-end analytics projects demonstrating real business impact.
-
----
-
-## 💼 Experience Snapshot
-
-### Deduce Technologies · Junior Analyst · Apr 2026 – Present · Bengaluru, India
-
-| Metric | Achievement |
-|---|---|
-| 📍 Daily POI Processing | **500+ records/day** with 99%+ mapping accuracy |
-| ✅ Data Accuracy | Maintained **99%+ quality standards** across high-volume datasets |
-| ⚡ Efficiency Improvement | **20% faster** validation through automated Excel workflows |
-| 🗂️ Dataset Scale | Cleaned and validated **8,500+ records** across client pipelines |
-
-**Key Responsibilities:**
-- Executed data cleaning, validation, and QA on high-volume datasets aligned to client guidelines
-- Processed and categorized POIs including location metadata — categories, coordinates, operating hours, addresses
-- Built and standardized Excel-based validation workflows to reduce manual errors
-- Collaborated with cross-functional teams to improve data consistency and operational reporting
+| At a glance | |
+| --- | --- |
+| **Targeting** | Java Backend Developer · Backend Engineer · SDE-1 · Associate Software Engineer |
+| **Primary stack** | Java 21, Spring Boot, Spring Security, Hibernate / JPA, PostgreSQL, Maven |
+| **Featured project** | [PayFlow](https://github.com/Sohan5002/PayFlow): payment system, under active development (Auth and Wallet foundations built) |
+| **Current role** | Junior Analyst, Deduce Technologies (data quality and validation) |
+| **Education** | B.Tech Information Technology, 2025 |
+| **Location** | Bengaluru, India |
+| **Contact** | [LinkedIn](https://linkedin.com/in/sohan-sahu-90a176229) · [sohansahu134589@gmail.com](mailto:sohansahu134589@gmail.com) |
 
 ---
 
-## 🛠️ Core Skills
+## 01 / ENGINEERING PROFILE
 
-### 📊 Data Analysis & BI
-![SQL](https://img.shields.io/badge/SQL-Advanced-0052CC?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-Advanced-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+I'm an Information Technology graduate currently working as a **Junior Analyst at Deduce Technologies** and developing my skills toward Java Backend Engineering.
 
-### 🐍 Programming & EDA
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![EDA](https://img.shields.io/badge/EDA-6A0DAD?style=for-the-badge)
+My primary engineering focus is building backend applications using **Java 21, Spring Boot, Spring Security and PostgreSQL**.
 
-### 🗄️ Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+I am particularly interested in:
 
-### 🔬 Analytics Competencies
-![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-00B4D8?style=for-the-badge)
-![Data Validation](https://img.shields.io/badge/Data%20Validation-00B4D8?style=for-the-badge)
-![Data Transformation](https://img.shields.io/badge/Data%20Transformation-00B4D8?style=for-the-badge)
-![KPI Reporting](https://img.shields.io/badge/KPI%20Reporting-FF6B6B?style=for-the-badge)
-![Dashboard Development](https://img.shields.io/badge/Dashboard%20Development-FF6B6B?style=for-the-badge)
+- Secure authentication and authorization.
+- REST API design and backend architecture.
+- Database integrity and transactional systems.
+- Service-to-service communication.
+- Writing maintainable and testable code.
 
----
+I believe good backend engineering is not just about making an API work — it is about making it secure, predictable and reliable.
 
-## 📂 Featured Projects
+<details>
+<summary><b>Professional background</b></summary>
 
-<details open>
-<summary><b>🎬 Netflix Business Intelligence Analysis</b> &nbsp;|&nbsp; SQL · Python · Power BI &nbsp;|&nbsp; 2026</summary>
-<br/>
+<br>
 
-| | |
-|---|---|
-| **Dataset** | 8,800+ Netflix titles across 80+ countries |
-| **Business Problem** | Uncover content strategy patterns, rating distributions, and release trends to inform content investment decisions |
-| **SQL** | 15+ queries using Joins, CTEs, CASE statements, and Window Functions |
-| **Python** | EDA using Pandas — content type trends, duration patterns, release frequency analysis |
-| **Power BI** | Interactive dashboard with KPI cards, slicers, and 10+ visualizations |
-| **Key Finding** | 35% increase in TV Show releases after 2017; content concentration in key markets identified |
-| **Business Value** | Insights applicable to content acquisition planning and regional content strategy |
-
-🔗 [View Repository](https://github.com/Sohan5002)
+- B.Tech in Information Technology — Technocrats Institute of Technology (2021–2025)
+- Junior Analyst — Deduce Technologies, Bengaluru (April 2026–Present)
+- Primary language — Java 21
+- Current engineering project — PayFlow
 
 </details>
 
 ---
 
-<details open>
-<summary><b>📦 Blinkit Grocery Business Insights Dashboard</b> &nbsp;|&nbsp; Excel · Power BI &nbsp;|&nbsp; 2026</summary>
-<br/>
+## 02 / TECHNOLOGY STACK
 
-| | |
-|---|---|
-| **Dataset** | 8,500+ grocery sales records |
-| **Business Problem** | Provide operations and sales teams with a unified view of outlet performance, product ratings, and sales trends |
-| **Excel** | Power Query, Pivot Tables, XLOOKUP for data cleaning and transformation |
-| **Power BI** | KPI cards, charts, slicers — 8+ visualizations enabling dynamic business analysis |
-| **Analysis** | Sales trends across 10 outlet categories; customer preference patterns; item-level performance |
-| **Business Value** | Dashboard designed to directly support inventory planning and outlet performance reporting |
+<div align="center">
 
-🔗 [View Repository](https://github.com/Sohan5002)
+**BACKEND ENGINEERING**
 
-</details>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" alt="Java, Spring, Hibernate and Maven" />
+
+**DATABASES & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github&theme=dark" alt="PostgreSQL, MySQL, Docker, Git and GitHub" />
+
+**DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=idea,postman&theme=dark" alt="IntelliJ IDEA and Postman" />
+
+</div>
+
+<br>
+
+| Category                | Technologies                            |
+| ----------------------- | --------------------------------------- |
+| Language                | Java 21                                 |
+| Backend                 | Spring Boot, Spring Security, REST APIs |
+| Persistence             | Hibernate, JPA                          |
+| Security                | JWT Authentication                      |
+| Database                | PostgreSQL, MySQL                       |
+| Build & Version Control | Maven, Git, GitHub                      |
+| Tools                   | IntelliJ IDEA, Docker, Postman          |
+
+<sub>Technologies are listed according to actual implementation and working knowledge; not all represent production-level expertise.</sub>
 
 ---
 
-## 🏆 Achievements
+## 03 / FEATURED ENGINEERING PROJECT
 
-```text
-✅  99%+ accuracy maintained across all data validation and POI processing tasks
-✅  500+ POIs processed daily with consistent quality at Deduce Technologies
-✅  20% improvement in validation efficiency through Excel workflow standardization
-✅  8,500+ records cleaned and analyzed across end-to-end analytics projects
-✅  8,800+ Netflix titles analyzed using SQL, Python, and Power BI
-✅  150+ SQL challenges solved covering Joins, CTEs, Aggregations, Window Functions
-✅  2 end-to-end analytics projects developed and published on GitHub
+<div align="center">
+
+<a href="https://github.com/Sohan5002/PayFlow"><img src="https://img.shields.io/badge/PROJECT-PAYFLOW-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="PayFlow project" /></a>
+
+# PayFlow
+
+### Backend Payment System
+
+A Java and Spring Boot based payment-system project with a microservices-oriented architecture.
+
+<sub>Currently under active development · Not production-ready</sub>
+
+</div>
+
+### Architecture at a glance
+
+```mermaid
+flowchart TD
+    Client([Client / API Consumer])
+
+    Auth["Auth Service<br/>In Progress"]
+    Wallet["Wallet Service<br/>In Progress"]
+
+    Common[["PayFlow Common<br/>Shared Security Components"]]
+
+    AuthDB[(Auth PostgreSQL)]
+    WalletDB[(Wallet PostgreSQL)]
+
+    Transaction["Transaction Service<br/>Planned"]
+    Ledger["Ledger Service<br/>Planned"]
+    Kafka["Kafka<br/>Not Implemented"]
+
+    Client --> Auth
+    Client --> Wallet
+
+    Auth --> AuthDB
+    Wallet --> WalletDB
+
+    Auth -. "JWT / Service Token" .-> Wallet
+
+    Common -.-> Auth
+    Common -.-> Wallet
+
+    Wallet -.-> Transaction
+    Transaction -.-> Ledger
+    Transaction -.-> Kafka
+
+    classDef implemented fill:#0E7490,stroke:#67E8F9,color:#FFFFFF
+    classDef progress fill:#102A43,stroke:#F59E0B,color:#FFFFFF
+    classDef planned fill:#202833,stroke:#64748B,color:#CBD5E1,stroke-dasharray:5 5
+    classDef missing fill:#202020,stroke:#B91C1C,color:#FCA5A5,stroke-dasharray:2 4
+
+    class Common implemented
+    class Auth,Wallet,AuthDB,WalletDB progress
+    class Transaction,Ledger planned
+    class Kafka missing
 ```
 
----
+<sub>Legend: cyan = implemented · amber = in progress · grey dashed = planned · red dashed = not implemented.</sub>
 
-## 🎓 Certifications
+### Implementation progress
 
-| Certification | Provider | Status |
-|---|---|---|
-| 📊 Data Analytics Essentials | Cisco Networking Academy | ✅ Completed |
-| 🗄️ SQL — Basic | HackerRank | ✅ Completed |
-| 🗄️ SQL — Intermediate | HackerRank | ✅ Completed |
+| Component                              | Current status                                      |
+| -------------------------------------- | --------------------------------------------------- |
+| Auth Service                           | In progress                                         |
+| JWT authentication foundation          | Implemented; final verification pending             |
+| Service-to-service security foundation | Implemented; final verification pending             |
+| Shared Common Module                   | Implemented                                         |
+| PostgreSQL integration                 | Configured                                          |
+| Wallet entities and repositories       | Implemented                                         |
+| Wallet security configuration          | Initial configuration; runtime verification pending |
+| Wallet business logic and APIs         | Under development                                   |
+| Transaction Service                    | Planned                                             |
+| Ledger Service                         | Planned                                             |
+| Kafka integration                      | Not implemented                                     |
 
----
+### Engineering concepts being explored
 
-## 💡 SQL Practice Stats
+- RSA-based JWT authentication.
+- User identity and service identity separation.
+- Shared security configuration.
+- Relational database modelling.
+- Wallet ownership and transaction integrity.
+- Service boundaries and backend API design.
 
-<div align="center">
-
-| Platform | Problems Solved | Topics Covered |
-|---|---|---|
-| HackerRank | 150+ | Joins · Aggregations · CTEs · Window Functions · CASE WHEN · Subqueries |
-
-</div>
-
-```sql
--- Sample of SQL competency demonstrated across projects
-SELECT
-    country,
-    content_type,
-    COUNT(*)                                        AS total_titles,
-    ROUND(AVG(duration_minutes), 2)                 AS avg_duration,
-    RANK() OVER (PARTITION BY content_type
-                 ORDER BY COUNT(*) DESC)            AS country_rank
-FROM netflix_titles
-WHERE release_year >= 2017
-GROUP BY country, content_type
-HAVING COUNT(*) > 10;
-```
-
----
-
-## 🎯 Current Focus
-
-```text
-📌 Advanced SQL & Query Optimization     ████████████░░░░  75%
-📌 Power BI Storytelling & DAX           ███████████░░░░░  70%
-📌 Python EDA & Data Wrangling           █████████░░░░░░░  60%
-📌 Dashboard Design & KPI Frameworks     ██████████░░░░░░  65%
-📌 Business Case Analysis                ████████░░░░░░░░  52%
-```
-
-**Currently building:**
-- 📊 Advanced Power BI reports with complex DAX measures and drill-through pages
-- 🔍 SQL case studies covering cohort analysis, funnel metrics, and revenue attribution
-- 🐍 Python-based EDA workflows for structured business datasets
-
----
-
-## 📊 GitHub Analytics
+**Technology:** Java 21 · Spring Boot · Spring Security · JWT · Hibernate / JPA · PostgreSQL · Maven
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sohan5002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0052cc&icon_color=00b4d8&text_color=ffffff&rank_icon=github" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan5002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0052cc&text_color=ffffff" height="180"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sohan5002&theme=tokyonight&hide_border=true&background=0d1117&ring=0052cc&fire=00b4d8&currStreakLabel=ffffff" width="60%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sohan5002&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%"/>
+<a href="https://github.com/Sohan5002/PayFlow"><img src="https://img.shields.io/badge/EXPLORE%20PAYFLOW-View%20Source-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Explore PayFlow source code" /></a>
 
 </div>
 
 ---
 
-## 📬 Contact
+## 04 / ENGINEERING FUNDAMENTALS
+
+| Foundation                   | Areas of focus                                        |
+| ---------------------------- | ----------------------------------------------------- |
+| Data Structures & Algorithms | Problem solving, complexity analysis                  |
+| Object-Oriented Programming  | Encapsulation, abstraction, inheritance, polymorphism |
+| DBMS                         | SQL, relational modelling, transactions               |
+| Operating Systems            | Processes, threads, memory and concurrency            |
+| Computer Networks            | HTTP, APIs, client-server communication               |
+
+---
+
+## 05 / CURRENT ENGINEERING FOCUS
 
 <div align="center">
 
-| Platform | Link |
-|---|---|
-| 💼 LinkedIn | [linkedin.com/in/sohan-sahu-90a176229](https://linkedin.com/in/sohan-sahu-90a176229) |
-| 🐙 GitHub | [github.com/Sohan5002](https://github.com/Sohan5002) |
-| 📧 Email | [sohansahu134589@gmail.com](mailto:sohansahu134589@gmail.com) |
-| 📍 Location | Bengaluru, Karnataka, India |
+| Focus area | Direction                                  |
+| :--------: | ------------------------------------------ |
+|   **01**   | Java problem solving and implementation    |
+|   **02**   | Spring Boot backend development            |
+|   **03**   | JWT authentication and authorization       |
+|   **04**   | Database transactions and data consistency |
+|   **05**   | Testing, Docker and deployment             |
 
 </div>
 
-<br/>
+---
+
+## 06 / PROFESSIONAL EXPERIENCE
+
+**Junior Analyst — Deduce Technologies**
+
+<sub>Bengaluru, India · April 2026 – Present</sub>
+
+- Perform structured data cleaning, mapping and validation.
+- Work on POI categorization and data quality assurance.
+- Follow client-specific data standards and quality workflows.
+- Use SQL and Python occasionally for data-related tasks.
+
+My current role has strengthened my attention to data accuracy, validation and systematic problem-solving — skills I also value in backend engineering.
+
+### Education
+
+**B.Tech, Information Technology**
+
+Technocrats Institute of Technology
+
+<sub>2021–2025 · CGPA: 7.5</sub>
+
+---
+
+## 07 / GITHUB ACTIVITY
 
 <div align="center">
 
-> *"The goal is to turn data into information, and information into insight." — Carly Fiorina*
+<a href="https://github.com/Sohan5002"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Sohan5002&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=C9D1D9&hide=contribs" alt="GitHub statistics" /></a>
+<a href="https://github.com/Sohan5002"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan5002&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=6" alt="Most used programming languages" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,100:0052cc&height=120&section=footer" width="100%"/>
+---
+
+## 08 / LET'S CONNECT
+
+I'm interested in opportunities where I can contribute to backend engineering, solve meaningful technical problems and grow alongside experienced engineers.
+
+<div align="center">
+
+<a href="https://linkedin.com/in/sohan-sahu-90a176229">LinkedIn</a> ·
+<a href="mailto:sohansahu134589@gmail.com">Email</a> ·
+<a href="https://github.com/Sohan5002">GitHub</a>
+
+<br><br>
+
+*Building with purpose. Learning through implementation. Improving every day.*
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:087EBA,100:0B1220&height=100&section=footer" />
+
+</div>
